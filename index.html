@@ -1,28 +1,52 @@
-<button class="max-w-sm w-full text-left bg-white dark:bg-gray-900 rounded-2xl shadow-md 
-overflow-hidden hover:shadow-2xl transition-all duration-300 cursor-pointer border
- border-gray-200 dark:border-gray-800">
-  <div>
-    <img class="w-full h-48 object-cover rounded-t-2xl" src="shoes.jfif" alt="Product image">
-    <span class="absolute top-2 left-2 bg-yellow-400 text-black text-xs font-semibold px-2 py-0.5 rounded-full">
-      Best Seller
-    </span>
-  </div>
-  <div class="p-4 space-y-2">
-    <h3 class="text-lg font-bold text-gray-900 dark:text-white">Nike Air Max 2024</h3>
-    <p class="text-gray-600 dark:text-gray-400 text-sm">
-      Sleek, breathable & ultra-comfortable sneakers for everyday wear.
-    </p>
-    <div class="flex items-center space-x-1 text-yellow-400 text-sm">
-      <span>★</span><span>★</span><span>★</span><span>★</span><span class="text-gray-300">★</span>
-      <span class="text-gray-500 dark:text-gray-400 ml-2 text-xs">(320 reviews)</span>
-    </div>   
-    <div class="flex justify-between items-center mt-3">
-      <span class="bg-gradient-to-r from-blue-500 to-indigo-600 text-white text-sm font-semibold px-3 py-1 rounded-lg shadow">
-        $129
-      </span>
-      <span class="text-sm text-blue-600 dark:text-blue-400 font-medium hover:underline">
-        Tap to buy →
-      </span>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black ">
+
+  <div class="flex flex-col-reverse lg:flex-row lg:items-start px-6 py-14 gap-24">
+    
+    <!-- Image (Bottom on phone, right side on desktop) -->
+    <img 
+      src="drinkminna-1000w.jpg" 
+      alt="Exact size" 
+      class="w-full max-w-[525px] h-auto rounded shadow"
+    />
+
+    <!-- Text (Top on phone, left on desktop) -->
+    <div class=" max-w-md mt-20 pl-6">
+      <h2 class="text-white font-bold  mb-4">
+        Made with Squarespace 
+      </h2>
+      <p class="text-base text-white sm:text-lg mb-4">
+        Get inspired by a collection of websites made by Squarespace users.
+      </p>
+
+      <!-- External CSS for Squarespace styling -->
+      <link rel="stylesheet" href="https://static1.squarespace.com/static/ta/5134cbefe4b0c6fb04df8065/12782/assets/styles/globals.css?12783" id="global-stylesheet">
+      <link rel="stylesheet" href="https://static1.squarespace.com/static/ta/5134cbefe4b0c6fb04df8065/12782/assets/styles/components/link.css">
+      <!-- Browse Templates Link -->
+      <a 
+        class="link link--has-anchor-animation inline-flex items-center gap-2 text-white  transition duration-300"
+        href="/templates"
+        aria-label="Browse Squarespace templates"
+      >
+        <span class="link__text ">
+          Browse Templates
+          <span aria-hidden="true" data-arrow="true" class="ml-2">
+            <span>→</span>
+            <span>→</span>
+          </span>
+        </span>
+      </a>
     </div>
   </div>
-</button>
+
+</body>
+</html>
+
+
